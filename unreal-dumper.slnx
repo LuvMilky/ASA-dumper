@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="unreal-dumper/unreal-dumper.vcxproj" Id="48b4fee5-3e1d-4fdf-9d74-3fd05043e5fe" />
+</Solution>
